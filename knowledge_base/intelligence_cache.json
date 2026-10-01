@@ -2150,5 +2150,47 @@
         "reason": "Already FDA-approved (2021)"
       }
     ]
+  },
+  {
+    "name": "Q3_2026_Strategic_Sweep_Overview",
+    "id": "SWEEP_Q3_2026",
+    "top_disease": "Multi-indication strategic sweep",
+    "score": 0.99,
+    "biomarker": "Multiple (PIK3CA, TP53-WT, KRAS G12V/G12D, HRD, PD-L1)",
+    "safety_signal": "Atezolizumab: 97.2% serious FAERS rate; Tiragolumab Phase 3 failure",
+    "journal": "RedClaw Internal Intelligence",
+    "strategic_note": "Q3 2026 sweep \u2014 41 findings across 4 domains. 5 strategic inflection points. See PDF.",
+    "evidence_title": "RedClaw Intelligence Update Q3 2026 \u2014 Sep 30 2026",
+    "date": "2026-09-30",
+    "doi": "internal:Q3_2026_sweep",
+    "nct_id": "N/A",
+    "new_opportunities": [
+      "CDK8 inhibitor programme \u2014 KRAS resistance bypass + immune synergy",
+      "PARP1-selective PROTAC/degrader \u2014 novel scaffold outside AZ series",
+      "KRAS G12V first-mover \u2014 CHEMBL5176540 lead, TIER-1 ADMET confirmed",
+      "Felis ABFE + Rhizome OS-1 GenomeClaw integration",
+      "BCL-XL PROTAC with novel E3 ligase (DCAF15/KEAP1)"
+    ],
+    "pipeline_gaps": [
+      "KRAS G12V/G12D coverage \u2014 G12V white space for provisional patent",
+      "EGFR exon20 insertion-selective inhibitor",
+      "CDK8 inhibitor for KRASi acquired resistance",
+      "PARP1-selective degrader (PROTAC)",
+      "Post-CDK4/6i CDK2 inhibitor combination (inavolisib+GDC-1971)"
+    ],
+    "assets_at_risk": [
+      "Tiragolumab+Atezolizumab \u2014 SKYSCRAPER-07 Phase 3 failure",
+      "Divarasib \u2014 daraxonrasib pan-RAS Phase 3 near-doubles OS; CDK8 resistance",
+      "Crovalimab \u2014 iptacopan (oral) + ravulizumab SC compress positioning",
+      "Simlukafusp alfa \u2014 FAP space crowded by Novartis 177Lu-FAP-2286 Phase 3"
+    ],
+    "sweep_date": "2026-09-30",
+    "domains_covered": [
+      "literature",
+      "competitive_trials",
+      "patents",
+      "arxiv_faers"
+    ],
+    "total_findings": 41
   }
 ]

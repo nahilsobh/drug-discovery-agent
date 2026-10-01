@@ -2466,5 +2466,48 @@
       "total_reports": 82
     }
   ],
-  "sar_patterns": []
+  "sar_patterns": [],
+  "sessions": [
+    {
+      "session_id": "q3_2026_sweep",
+      "date": "2026-09-30",
+      "title": "Q3 2026 RedClaw Intelligence Update \u2014 September Sweep",
+      "executive_summary_snippet": "41 findings: TIGIT Phase 3 failure demands programme pivot; daraxonrasib pan-RAS OS data intensifies KRAS competition; inavolisib+GDC-1971 post-CDK4/6i combination is highest near-term value extension; KRAS G12V and PARP1 PROTAC are provisional patent priorities; GenomeClaw upgrades: HEDGEHOG gate + Felis ABFE + Rhizome OS-1.",
+      "new_opportunities": [
+        "CDK8 inhibitor programme \u2014 KRAS resistance bypass + immune synergy",
+        "PARP1-selective PROTAC/degrader \u2014 novel scaffold outside AZ series",
+        "KRAS G12V first-mover \u2014 CHEMBL5176540 lead, TIER-1 ADMET confirmed",
+        "Felis ABFE + Rhizome OS-1 GenomeClaw integration",
+        "BCL-XL PROTAC with novel E3 ligase (DCAF15/KEAP1)"
+      ],
+      "pipeline_gaps": [
+        "KRAS G12V/G12D coverage \u2014 G12V white space for provisional patent",
+        "EGFR exon20 insertion-selective inhibitor",
+        "CDK8 inhibitor for KRASi acquired resistance",
+        "PARP1-selective degrader (PROTAC)",
+        "Post-CDK4/6i CDK2 inhibitor combination (inavolisib+GDC-1971)"
+      ],
+      "assets_at_risk": [
+        "Tiragolumab+Atezolizumab \u2014 SKYSCRAPER-07 Phase 3 failure",
+        "Divarasib \u2014 daraxonrasib pan-RAS Phase 3 near-doubles OS; CDK8 resistance",
+        "Crovalimab \u2014 iptacopan (oral) + ravulizumab SC compress positioning",
+        "Simlukafusp alfa \u2014 FAP space crowded by Novartis 177Lu-FAP-2286 Phase 3"
+      ],
+      "combination_strategies": [
+        "Divarasib+defactinib (FAKi)+avutometinib (RAF/MEK) \u2014 KRAS G12C resistance-preemption triplet",
+        "Inavolisib+GDC-1971 (CDK2i) \u2014 post-CDK4/6i HR+/HER2- MBC (PIK3CA+TP53-WT biomarker)",
+        "CDK8i+KRAS G12Di+anti-CTLA-4 \u2014 acquired resistance bypass triplet for PDAC"
+      ],
+      "patent_priorities": [
+        "KRAS G12V: CHEMBL5176540 lead (IC50 500nM, TIER-1 ADMET) \u2014 file provisional before further disclosure",
+        "PARP1-selective PROTAC: novel scaffold outside AZ pyrido[2,3-d]pyrimidinedione series, CRBN/DCAF15 E3"
+      ],
+      "toolchain_upgrades": [
+        "HEDGEHOG 6-stage MedChem gate \u2014 mandatory for all KRAS generative campaigns",
+        "Felis ABFE \u2014 post-cluster_scaffolds zero-shot binding free energy ranking",
+        "Rhizome OS-1 graph diffusion \u2014 BCL6 scaffold diversification front-end",
+        "MEGA-CL ADMET \u2014 research-phase only (CC BY-NC-SA); commercial alternative required"
+      ]
+    }
+  ]
 }
