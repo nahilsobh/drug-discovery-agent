@@ -80,10 +80,12 @@ python3.11 run_agent.py "CEO strategic briefing — generate PDF"
 
 Key env vars:
 ```bash
-# Model selection — Anthropic benchmarks (Protocol QA, bioinformatics) show
-# claude-sonnet-4-6 can match or exceed opus on life-sciences reasoning tasks
-# at lower cost/latency. Use opus for complex multi-step strategic queries.
-AGENT_MODEL=claude-opus-4-6      # default; try claude-sonnet-4-6 for speed
+# Model selection — current valid model IDs (Claude 5 family, Sept 2026):
+#   claude-opus-5-5      — most capable; use for complex multi-step strategic queries
+#   claude-sonnet-5-5    — faster/cheaper; adequate for focused single-tool queries
+#   claude-fable-5-1     — same underlying model as Mythos 5; safety guardrails applied
+#   claude-haiku-4-5-20251001 — cheapest; not recommended for ReAct loops
+AGENT_MODEL=claude-opus-5-5      # default; use claude-sonnet-5-5 for speed
 AGENT_MAX_TURNS=30               # default 20
 CLAWAPI_URL=http://127.0.0.1:8083  # GenomeClaw API
 AUDIT_SUMMARY=1                  # print audit table at end of run

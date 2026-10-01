@@ -1355,7 +1355,13 @@ def make_client() -> anthropic.Anthropic:
 
     if api_key and not api_key.startswith("sk-ant-YOUR"):
         print("[Auth] Using API key → direct Anthropic API")
-        return anthropic.Anthropic(api_key=api_key)
+        # Pass base_url explicitly so that an inherited ANTHROPIC_BASE_URL from a
+        # parent process (e.g. Claude Code proxy) cannot redirect SDK calls away
+        # from api.anthropic.com.
+        return anthropic.Anthropic(
+            api_key=api_key,
+            base_url="https://api.anthropic.com",
+        )
 
     if auth_token:
         print("[Auth] Subscription token detected → starting local proxy")

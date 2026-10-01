@@ -6,7 +6,7 @@ OT_URL      = "https://api.platform.opentargets.org/api/v4/graphql"
 CACHE_PATH  = "knowledge_base/intelligence_cache.json"
 UNIPROT_URL = "https://rest.uniprot.org/uniprotkb/search"
 OPENFDA_URL = "https://api.fda.gov/drug/drugsfda.json"
-MODEL       = os.environ.get("AGENT_MODEL", "claude-opus-4-6")
+MODEL       = os.environ.get("AGENT_MODEL", "claude-opus-5-5")
 MAX_TURNS   = int(os.environ.get("AGENT_MAX_TURNS", "20"))
 
 CLAWAPI_URL   = os.environ.get("CLAWAPI_URL", "http://127.0.0.1:8083")
